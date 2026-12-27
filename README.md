@@ -169,7 +169,7 @@ These are sample model predictions, not guaranteed real-world outcomes.
 
 BE Information Technology Student
 
-GitHub: [RohanWayal10](https://github.com/RohanWayal10)
+GitHub: [Rohan Wayal](https://github.com/RohanWayal10)
 
 ---
 
